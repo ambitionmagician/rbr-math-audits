@@ -1,0 +1,1502 @@
+{
+  "nodes": [
+    {
+      "label": "thm:main",
+      "kind": "theorem",
+      "title": "Zero-plane rigidity",
+      "number": "1.1",
+      "section": "1",
+      "section_title": "Introduction",
+      "statement_refs": [],
+      "proof_refs": [
+        "prop:parallel-blocks"
+      ],
+      "cites": [
+        {
+          "key": "deRham1952",
+          "locator": "",
+          "where": "proof"
+        },
+        {
+          "key": "Berger1961",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "Yang2000",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "Costa2004",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "CaoTran2018",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "GurskyLeBrun1999",
+          "locator": "Theorem A",
+          "where": "prose"
+        },
+        {
+          "key": "Yang2000",
+          "locator": "Section 6",
+          "where": "prose"
+        },
+        {
+          "key": "CaoTran2018",
+          "locator": "Proposition 2.2",
+          "where": "prose"
+        },
+        {
+          "key": "MicallefWang1993",
+          "locator": "Theorem 4.4",
+          "where": "prose"
+        },
+        {
+          "key": "Brendle2010",
+          "locator": "Theorem 1",
+          "where": "prose"
+        },
+        {
+          "key": "Cheng2026",
+          "locator": "Theorem 1.2",
+          "where": "prose"
+        },
+        {
+          "key": "GurskyMalchiodi2026",
+          "locator": "Theorem 1.1",
+          "where": "prose"
+        },
+        {
+          "key": "Liu2025",
+          "locator": "Theorem 1.1",
+          "where": "prose"
+        },
+        {
+          "key": "DiCerbo2026",
+          "locator": "Proposition 3.2",
+          "where": "prose"
+        },
+        {
+          "key": "OpenAI2026P",
+          "locator": "",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": [
+        "thm:main"
+      ]
+    },
+    {
+      "label": "cor:nonnegative-classification",
+      "kind": "corollary",
+      "title": "",
+      "number": "1.2",
+      "section": "1",
+      "section_title": "Introduction",
+      "statement_refs": [],
+      "proof_refs": [
+        "sec:introduction",
+        "prop:constant-norms",
+        "prop:parallel-blocks"
+      ],
+      "cites": [
+        {
+          "key": "Myers1941",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "Hitchin1981",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "Obata1962",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "Derdzinski1983",
+          "locator": "Remark 7",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": [
+        "sec:classification",
+        "lem:curvature-blocks",
+        "sec:preliminaries",
+        "sec:analytic",
+        "sec:volume",
+        "sec:hessian",
+        "sec:coupling",
+        "sec:classification",
+        "thm:main",
+        "sec:certificates"
+      ]
+    },
+    {
+      "label": "lem:curvature-blocks",
+      "kind": "lemma",
+      "title": "Curvature blocks and nonnegative sectional curvature",
+      "number": "2.1",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:spin-algebra",
+      "kind": "lemma",
+      "title": "Representation rules",
+      "number": "2.2",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:quadratic-curvature-action",
+      "kind": "lemma",
+      "title": "Curvature-weighted operators",
+      "number": "2.3",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [
+        "lem:spin-algebra"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:weyl-derivative-equations",
+      "kind": "proposition",
+      "title": "Differential equations for the Weyl blocks",
+      "number": "2.4",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [
+        "lem:curvature-blocks",
+        "lem:quadratic-curvature-action",
+        "eq:1"
+      ],
+      "cites": [
+        {
+          "key": "GurskyLeBrun1999",
+          "locator": "Lemma 4, Equations (10)--(12)",
+          "where": "prose"
+        },
+        {
+          "key": "CalderbankGauduchonHerzlich2000",
+          "locator": "Equation (7.1)",
+          "where": "prose"
+        },
+        {
+          "key": "OpenAI2026P",
+          "locator": "Lemma 2.5 and Proposition 2.6",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "eq:1"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:gradient-parametrization",
+      "kind": "lemma",
+      "title": "Parametrization of the Bianchi gradient space",
+      "number": "2.5",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [
+        "eq:2"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:weak-norm-equation",
+      "kind": "proposition",
+      "title": "Weak norm equation, including the zero set",
+      "number": "2.6",
+      "section": "2",
+      "section_title": "Curvature blocks and their covariant derivatives",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:2",
+        "eq:3"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:3"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:weighted-variance",
+      "kind": "proposition",
+      "title": "Weighted variance",
+      "number": "3.1",
+      "section": "3",
+      "section_title": "Scalar estimates and the characteristic identities",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [
+        {
+          "key": "Ilias",
+          "locator": "Theorem 3",
+          "where": "prose"
+        },
+        {
+          "key": "OpenAI2026P",
+          "locator": "Proposition 3.2",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "eq:4"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:sharp-sobolev",
+      "kind": "proposition",
+      "title": "Normalized Sobolev inequality",
+      "number": "3.2",
+      "section": "3",
+      "section_title": "Scalar estimates and the characteristic identities",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [
+        {
+          "key": "GurskyLeBrun1999",
+          "locator": "Theorem 1",
+          "where": "prose"
+        },
+        {
+          "key": "OpenAI2026P",
+          "locator": "Proposition 3.3",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:weyl-gap",
+      "kind": "proposition",
+      "title": "Weyl-norm gap",
+      "number": "3.3",
+      "section": "3",
+      "section_title": "Scalar estimates and the characteristic identities",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:2",
+        "prop:sharp-sobolev",
+        "eq:5",
+        "eq:3"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:5"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:characteristic-identities",
+      "kind": "proposition",
+      "title": "Characteristic identities",
+      "number": "3.4",
+      "section": "3",
+      "section_title": "Scalar estimates and the characteristic identities",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:6"
+      ],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Proposition 3.4",
+          "where": "proof"
+        },
+        {
+          "key": "Gilkey1984",
+          "locator": "Theorems 1.7.6 and 4.8.16",
+          "where": "proof"
+        }
+      ],
+      "eq_labels": [
+        "eq:6"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:upper-volume-deficit",
+      "kind": "proposition",
+      "title": "Upper volume deficit",
+      "number": "4.1",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:8",
+        "lem:upper-polar",
+        "lem:upper-radial",
+        "eq:7"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:7"
+      ],
+      "prose_refs": [
+        "eq:6",
+        "eq:7",
+        "prop:balanced-moments"
+      ]
+    },
+    {
+      "label": "lem:geodesic-averages",
+      "kind": "lemma",
+      "title": "Geodesic averages",
+      "number": "4.2",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [
+        {
+          "key": "Myers1941",
+          "locator": "",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "eq:8"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:upper-polar",
+      "kind": "lemma",
+      "title": "Upper polar bound",
+      "number": "4.3",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Lemmas 4.5--4.6",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:discrete-jacobi",
+      "kind": "lemma",
+      "title": "The discrete Jacobi determinant",
+      "number": "4.4",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:upper-radial",
+      "kind": "lemma",
+      "title": "Upper radial comparison",
+      "number": "4.5",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [
+        "lem:discrete-jacobi"
+      ],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Section 4",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": [
+        "prop:upper-volume-deficit"
+      ]
+    },
+    {
+      "label": "lem:sine-minorant",
+      "kind": "lemma",
+      "title": "A rational sine minorant",
+      "number": "4.6",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Lemma 4.8",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:moment-obstruction",
+      "kind": "lemma",
+      "title": "Two constrained moments",
+      "number": "4.7",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:balanced-moments",
+      "kind": "proposition",
+      "title": "Balanced Weyl moments",
+      "number": "4.8",
+      "section": "4",
+      "section_title": "Upper volume deficit and balanced Weyl moments",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:6",
+        "eq:7",
+        "eq:6",
+        "eq:3",
+        "eq:4",
+        "lem:moment-obstruction",
+        "eq:9",
+        "eq:6"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:9"
+      ],
+      "prose_refs": [
+        "lem:moment-obstruction"
+      ]
+    },
+    {
+      "label": "lem:hessian-components",
+      "kind": "lemma",
+      "title": "The two Hessian components",
+      "number": "5.1",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:hessian-operator",
+      "kind": "lemma",
+      "title": "Nonnegativity on the highest Hessian type",
+      "number": "5.2",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:weighted-hessian",
+      "kind": "proposition",
+      "title": "Weighted Hessian inequality",
+      "number": "5.3",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [
+        "eq:10"
+      ],
+      "proof_refs": [
+        "lem:hessian-operator",
+        "eq:10",
+        "eq:1",
+        "eq:10",
+        "lem:hessian-components",
+        "lem:hessian-operator"
+      ],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Lemma 5.4",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "eq:10",
+        "eq:weighted-hessian-square"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:hessian-matrices",
+      "kind": "lemma",
+      "title": "The quadratic-form matrices",
+      "number": "5.4",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [
+        "eq:2"
+      ],
+      "proof_refs": [
+        "eq:2",
+        "eq:11"
+      ],
+      "cites": [
+        {
+          "key": "OpenAI2026P",
+          "locator": "Lemmas 5.5--5.6 and Proposition 5.7",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "eq:11",
+        "eq:12"
+      ],
+      "prose_refs": [
+        "prop:weighted-hessian"
+      ]
+    },
+    {
+      "label": "lem:cubic-contraction",
+      "kind": "lemma",
+      "title": "The cubic contraction",
+      "number": "5.5",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:2",
+        "eq:13"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:13"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:real-vector-projections",
+      "kind": "lemma",
+      "title": "Real-vector projection identities",
+      "number": "5.6",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:hessian-projection-cost",
+      "kind": "proposition",
+      "title": "The projection cost",
+      "number": "5.7",
+      "section": "5",
+      "section_title": "A weighted Hessian inequality for the Weyl blocks",
+      "statement_refs": [
+        "eq:12"
+      ],
+      "proof_refs": [
+        "lem:real-vector-projections",
+        "eq:14",
+        "eq:14"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eq:14"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:coupling-estimates",
+      "kind": "proposition",
+      "title": "Three bounds for the combined integrand",
+      "number": "6.1",
+      "section": "6",
+      "section_title": "Coupling the two Weyl blocks",
+      "statement_refs": [
+        "eq:3"
+      ],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [
+        "eq:19",
+        "eq:20",
+        "eq:21",
+        "eq:22",
+        "eq:23"
+      ],
+      "prose_refs": [
+        "sec:classification",
+        "sec:certificates",
+        "eq:13",
+        "eq:10",
+        "eq:14",
+        "lem:scalar-certificates",
+        "eq:19",
+        "eq:20",
+        "eq:20",
+        "prop:coupling-estimates",
+        "eq:20",
+        "eq:20",
+        "lem:scalar-certificates",
+        "eq:20",
+        "eq:11",
+        "eq:16",
+        "lem:matrix-certificates",
+        "eq:21",
+        "eq:2",
+        "eq:11",
+        "lem:matrix-certificates",
+        "eq:16",
+        "eq:18",
+        "lem:matrix-certificates",
+        "lem:potential-certificate",
+        "eq:23",
+        "eq:3",
+        "prop:coupling-estimates",
+        "sec:certificates"
+      ]
+    },
+    {
+      "label": "prop:constant-norms",
+      "kind": "proposition",
+      "title": "Constancy of the two Weyl norms",
+      "number": "7.1",
+      "section": "7",
+      "section_title": "The equality case and the parallel splitting",
+      "statement_refs": [],
+      "proof_refs": [
+        "prop:balanced-moments",
+        "prop:coupling-estimates",
+        "prop:weak-norm-equation",
+        "prop:weyl-gap"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "prop:parallel-blocks",
+      "kind": "proposition",
+      "title": "Parallel Weyl blocks",
+      "number": "7.2",
+      "section": "7",
+      "section_title": "The equality case and the parallel splitting",
+      "statement_refs": [],
+      "proof_refs": [
+        "eq:3"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:bernstein-conversion",
+      "kind": "lemma",
+      "title": "Bernstein conversion",
+      "number": "A.1",
+      "section": "A",
+      "section_title": "Exact polynomial certificates",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:scalar-certificates",
+      "kind": "lemma",
+      "title": "Scalar certificates",
+      "number": "A.2",
+      "section": "A",
+      "section_title": "Exact polynomial certificates",
+      "statement_refs": [
+        "sec:coupling"
+      ],
+      "proof_refs": [
+        "lem:bernstein-conversion",
+        "lem:bernstein-conversion"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": [
+        "eq:22",
+        "eq:22",
+        "eq:22",
+        "eq:21"
+      ]
+    },
+    {
+      "label": "lem:matrix-certificates",
+      "kind": "lemma",
+      "title": "Matrix and boundary certificates",
+      "number": "A.3",
+      "section": "A",
+      "section_title": "Exact polynomial certificates",
+      "statement_refs": [],
+      "proof_refs": [
+        "fig:certificate-domains",
+        "eq:15",
+        "lem:bernstein-conversion",
+        "eq:21",
+        "lem:bernstein-conversion"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "fig:certificate-domains"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "lem:potential-certificate",
+      "kind": "lemma",
+      "title": "The polynomial $F$",
+      "number": "A.4",
+      "section": "A",
+      "section_title": "Exact polynomial certificates",
+      "statement_refs": [],
+      "proof_refs": [
+        "lem:bernstein-conversion"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": [
+        "lem:scalar-certificates",
+        "lem:matrix-certificates",
+        "lem:potential-certificate",
+        "sec:coupling",
+        "prop:coupling-estimates",
+        "sec:coupling"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "thm:main",
+      "to": "prop:parallel-blocks",
+      "via": "prop:parallel-blocks",
+      "where": "proof"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:1",
+      "via": "sec:introduction",
+      "where": "proof"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "prop:constant-norms",
+      "via": "prop:constant-norms",
+      "where": "proof"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "prop:parallel-blocks",
+      "via": "prop:parallel-blocks",
+      "where": "proof"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:7",
+      "via": "sec:classification",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "lem:curvature-blocks",
+      "via": "lem:curvature-blocks",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:2",
+      "via": "sec:preliminaries",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:3",
+      "via": "sec:analytic",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:4",
+      "via": "sec:volume",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:5",
+      "via": "sec:hessian",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:6",
+      "via": "sec:coupling",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "thm:main",
+      "via": "thm:main",
+      "where": "prose"
+    },
+    {
+      "from": "cor:nonnegative-classification",
+      "to": "sec:A",
+      "via": "sec:certificates",
+      "where": "prose"
+    },
+    {
+      "from": "lem:quadratic-curvature-action",
+      "to": "lem:spin-algebra",
+      "via": "lem:spin-algebra",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weyl-derivative-equations",
+      "to": "lem:curvature-blocks",
+      "via": "lem:curvature-blocks",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weyl-derivative-equations",
+      "to": "lem:quadratic-curvature-action",
+      "via": "lem:quadratic-curvature-action",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weak-norm-equation",
+      "to": "lem:gradient-parametrization",
+      "via": "eq:2",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weyl-gap",
+      "to": "lem:gradient-parametrization",
+      "via": "eq:2",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weyl-gap",
+      "to": "prop:sharp-sobolev",
+      "via": "prop:sharp-sobolev",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weyl-gap",
+      "to": "prop:weak-norm-equation",
+      "via": "eq:3",
+      "where": "proof"
+    },
+    {
+      "from": "prop:upper-volume-deficit",
+      "to": "lem:geodesic-averages",
+      "via": "eq:8",
+      "where": "proof"
+    },
+    {
+      "from": "prop:upper-volume-deficit",
+      "to": "lem:upper-polar",
+      "via": "lem:upper-polar",
+      "where": "proof"
+    },
+    {
+      "from": "prop:upper-volume-deficit",
+      "to": "lem:upper-radial",
+      "via": "lem:upper-radial",
+      "where": "proof"
+    },
+    {
+      "from": "prop:upper-volume-deficit",
+      "to": "prop:characteristic-identities",
+      "via": "eq:6",
+      "where": "prose"
+    },
+    {
+      "from": "prop:upper-volume-deficit",
+      "to": "prop:balanced-moments",
+      "via": "prop:balanced-moments",
+      "where": "prose"
+    },
+    {
+      "from": "lem:upper-radial",
+      "to": "lem:discrete-jacobi",
+      "via": "lem:discrete-jacobi",
+      "where": "proof"
+    },
+    {
+      "from": "lem:upper-radial",
+      "to": "prop:upper-volume-deficit",
+      "via": "prop:upper-volume-deficit",
+      "where": "prose"
+    },
+    {
+      "from": "prop:balanced-moments",
+      "to": "prop:characteristic-identities",
+      "via": "eq:6",
+      "where": "proof"
+    },
+    {
+      "from": "prop:balanced-moments",
+      "to": "prop:upper-volume-deficit",
+      "via": "eq:7",
+      "where": "proof"
+    },
+    {
+      "from": "prop:balanced-moments",
+      "to": "prop:weak-norm-equation",
+      "via": "eq:3",
+      "where": "proof"
+    },
+    {
+      "from": "prop:balanced-moments",
+      "to": "prop:weighted-variance",
+      "via": "eq:4",
+      "where": "proof"
+    },
+    {
+      "from": "prop:balanced-moments",
+      "to": "lem:moment-obstruction",
+      "via": "lem:moment-obstruction",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weighted-hessian",
+      "to": "lem:hessian-operator",
+      "via": "lem:hessian-operator",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weighted-hessian",
+      "to": "prop:weyl-derivative-equations",
+      "via": "eq:1",
+      "where": "proof"
+    },
+    {
+      "from": "prop:weighted-hessian",
+      "to": "lem:hessian-components",
+      "via": "lem:hessian-components",
+      "where": "proof"
+    },
+    {
+      "from": "lem:hessian-matrices",
+      "to": "lem:gradient-parametrization",
+      "via": "eq:2",
+      "where": "statement"
+    },
+    {
+      "from": "lem:hessian-matrices",
+      "to": "prop:weighted-hessian",
+      "via": "prop:weighted-hessian",
+      "where": "prose"
+    },
+    {
+      "from": "lem:cubic-contraction",
+      "to": "lem:gradient-parametrization",
+      "via": "eq:2",
+      "where": "proof"
+    },
+    {
+      "from": "prop:hessian-projection-cost",
+      "to": "lem:hessian-matrices",
+      "via": "eq:12",
+      "where": "statement"
+    },
+    {
+      "from": "prop:hessian-projection-cost",
+      "to": "lem:real-vector-projections",
+      "via": "lem:real-vector-projections",
+      "where": "proof"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "prop:weak-norm-equation",
+      "via": "eq:3",
+      "where": "statement"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "sec:7",
+      "via": "sec:classification",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "sec:A",
+      "via": "sec:certificates",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:cubic-contraction",
+      "via": "eq:13",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "prop:weighted-hessian",
+      "via": "eq:10",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "prop:hessian-projection-cost",
+      "via": "eq:14",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:scalar-certificates",
+      "via": "lem:scalar-certificates",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:hessian-matrices",
+      "via": "eq:11",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "sec:6",
+      "via": "eq:16",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:matrix-certificates",
+      "via": "lem:matrix-certificates",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:gradient-parametrization",
+      "via": "eq:2",
+      "where": "prose"
+    },
+    {
+      "from": "prop:coupling-estimates",
+      "to": "lem:potential-certificate",
+      "via": "lem:potential-certificate",
+      "where": "prose"
+    },
+    {
+      "from": "prop:constant-norms",
+      "to": "prop:balanced-moments",
+      "via": "prop:balanced-moments",
+      "where": "proof"
+    },
+    {
+      "from": "prop:constant-norms",
+      "to": "prop:coupling-estimates",
+      "via": "prop:coupling-estimates",
+      "where": "proof"
+    },
+    {
+      "from": "prop:constant-norms",
+      "to": "prop:weak-norm-equation",
+      "via": "prop:weak-norm-equation",
+      "where": "proof"
+    },
+    {
+      "from": "prop:constant-norms",
+      "to": "prop:weyl-gap",
+      "via": "prop:weyl-gap",
+      "where": "proof"
+    },
+    {
+      "from": "prop:parallel-blocks",
+      "to": "prop:weak-norm-equation",
+      "via": "eq:3",
+      "where": "proof"
+    },
+    {
+      "from": "lem:scalar-certificates",
+      "to": "sec:6",
+      "via": "sec:coupling",
+      "where": "statement"
+    },
+    {
+      "from": "lem:scalar-certificates",
+      "to": "lem:bernstein-conversion",
+      "via": "lem:bernstein-conversion",
+      "where": "proof"
+    },
+    {
+      "from": "lem:scalar-certificates",
+      "to": "prop:coupling-estimates",
+      "via": "eq:22",
+      "where": "prose"
+    },
+    {
+      "from": "lem:matrix-certificates",
+      "to": "sec:6",
+      "via": "eq:15",
+      "where": "proof"
+    },
+    {
+      "from": "lem:matrix-certificates",
+      "to": "lem:bernstein-conversion",
+      "via": "lem:bernstein-conversion",
+      "where": "proof"
+    },
+    {
+      "from": "lem:matrix-certificates",
+      "to": "prop:coupling-estimates",
+      "via": "eq:21",
+      "where": "proof"
+    },
+    {
+      "from": "lem:potential-certificate",
+      "to": "lem:bernstein-conversion",
+      "via": "lem:bernstein-conversion",
+      "where": "proof"
+    },
+    {
+      "from": "lem:potential-certificate",
+      "to": "lem:scalar-certificates",
+      "via": "lem:scalar-certificates",
+      "where": "prose"
+    },
+    {
+      "from": "lem:potential-certificate",
+      "to": "lem:matrix-certificates",
+      "via": "lem:matrix-certificates",
+      "where": "prose"
+    },
+    {
+      "from": "lem:potential-certificate",
+      "to": "sec:6",
+      "via": "sec:coupling",
+      "where": "prose"
+    },
+    {
+      "from": "lem:potential-certificate",
+      "to": "prop:coupling-estimates",
+      "via": "prop:coupling-estimates",
+      "where": "prose"
+    }
+  ],
+  "imports": {
+    "deRham1952": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "proof"
+      }
+    ],
+    "Berger1961": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "Yang2000": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Section 6",
+        "where": "prose"
+      }
+    ],
+    "Costa2004": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "CaoTran2018": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Proposition 2.2",
+        "where": "prose"
+      }
+    ],
+    "GurskyLeBrun1999": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem A",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:weyl-derivative-equations",
+        "number": "2.4",
+        "locator": "Lemma 4, Equations (10)--(12)",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:sharp-sobolev",
+        "number": "3.2",
+        "locator": "Theorem 1",
+        "where": "prose"
+      }
+    ],
+    "MicallefWang1993": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 4.4",
+        "where": "prose"
+      }
+    ],
+    "Brendle2010": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 1",
+        "where": "prose"
+      }
+    ],
+    "Cheng2026": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 1.2",
+        "where": "prose"
+      }
+    ],
+    "GurskyMalchiodi2026": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 1.1",
+        "where": "prose"
+      }
+    ],
+    "Liu2025": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 1.1",
+        "where": "prose"
+      }
+    ],
+    "DiCerbo2026": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Proposition 3.2",
+        "where": "prose"
+      }
+    ],
+    "OpenAI2026P": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:weyl-derivative-equations",
+        "number": "2.4",
+        "locator": "Lemma 2.5 and Proposition 2.6",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:weighted-variance",
+        "number": "3.1",
+        "locator": "Proposition 3.2",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:sharp-sobolev",
+        "number": "3.2",
+        "locator": "Proposition 3.3",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:characteristic-identities",
+        "number": "3.4",
+        "locator": "Proposition 3.4",
+        "where": "proof"
+      },
+      {
+        "used_in": "lem:upper-polar",
+        "number": "4.3",
+        "locator": "Lemmas 4.5--4.6",
+        "where": "prose"
+      },
+      {
+        "used_in": "lem:upper-radial",
+        "number": "4.5",
+        "locator": "Section 4",
+        "where": "prose"
+      },
+      {
+        "used_in": "lem:sine-minorant",
+        "number": "4.6",
+        "locator": "Lemma 4.8",
+        "where": "prose"
+      },
+      {
+        "used_in": "prop:weighted-hessian",
+        "number": "5.3",
+        "locator": "Lemma 5.4",
+        "where": "prose"
+      },
+      {
+        "used_in": "lem:hessian-matrices",
+        "number": "5.4",
+        "locator": "Lemmas 5.5--5.6 and Proposition 5.7",
+        "where": "prose"
+      }
+    ],
+    "Myers1941": [
+      {
+        "used_in": "cor:nonnegative-classification",
+        "number": "1.2",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "lem:geodesic-averages",
+        "number": "4.2",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "Hitchin1981": [
+      {
+        "used_in": "cor:nonnegative-classification",
+        "number": "1.2",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "Obata1962": [
+      {
+        "used_in": "cor:nonnegative-classification",
+        "number": "1.2",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "Derdzinski1983": [
+      {
+        "used_in": "cor:nonnegative-classification",
+        "number": "1.2",
+        "locator": "Remark 7",
+        "where": "prose"
+      }
+    ],
+    "CalderbankGauduchonHerzlich2000": [
+      {
+        "used_in": "prop:weyl-derivative-equations",
+        "number": "2.4",
+        "locator": "Equation (7.1)",
+        "where": "prose"
+      }
+    ],
+    "Ilias": [
+      {
+        "used_in": "prop:weighted-variance",
+        "number": "3.1",
+        "locator": "Theorem 3",
+        "where": "prose"
+      }
+    ],
+    "Gilkey1984": [
+      {
+        "used_in": "prop:characteristic-identities",
+        "number": "3.4",
+        "locator": "Theorems 1.7.6 and 4.8.16",
+        "where": "proof"
+      }
+    ]
+  },
+  "citation_counts": {
+    "Berger1961": 1,
+    "Yang2000": 2,
+    "Costa2004": 1,
+    "CaoTran2018": 2,
+    "GurskyLeBrun1999": 4,
+    "MicallefWang1993": 1,
+    "Brendle2010": 1,
+    "Cheng2026": 1,
+    "GurskyMalchiodi2026": 1,
+    "Liu2025": 1,
+    "DiCerbo2026": 1,
+    "OpenAI2026P": 16,
+    "Myers1941": 2,
+    "Hitchin1981": 1,
+    "Obata1962": 1,
+    "Derdzinski1983": 2,
+    "CalderbankGauduchonHerzlich2000": 2,
+    "Ilias": 1,
+    "Gilkey1984": 1,
+    "deRham1952": 1,
+    "BoudaoudCarusoRoy2008": 1,
+    "Roy2007": 1
+  },
+  "section_labels": {
+    "sec:introduction": "1",
+    "sec:preliminaries": "2",
+    "sec:analytic": "3",
+    "sec:volume": "4",
+    "sec:hessian": "5",
+    "sec:coupling": "6",
+    "sec:classification": "7",
+    "sec:certificates": "A"
+  }
+}

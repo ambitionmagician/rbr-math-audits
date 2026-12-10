@@ -1,0 +1,25 @@
+{
+  "title": "RBR Audit Package: Zero-Plane Rigidity for Einstein Four-Manifolds (OpenAI Math Release, October 2026)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-09",
+  "creators": [
+    {
+      "name": "Jensen, Brent Allen",
+      "affiliation": "Radical Blueprinting Research",
+      "orcid": "0009-0007-1004-0742"
+    }
+  ],
+  "description": "<p>Automated triage audit of the OpenAI Math Release preprint <em>Zero-Plane Rigidity for Einstein Four-Manifolds</em> (October 4, 2026). The package contains the RBR audit report (PDF and DOCX), an independent exact re-derivation of every finite polynomial certificate in the paper (93 checks, SymPy, code-independent of the authors' verifier), and a shared LaTeX lemma-graph parser with its outputs.</p><p><strong>All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness.</strong> The checks cover the finite arithmetic layer only; the report ranks the geometric and analytic steps a human referee should check first.</p>",
+  "keywords": ["Einstein manifolds", "four-manifolds", "Weyl curvature", "nonnegative sectional curvature", "Bernstein certificates", "proof audit", "automated triage", "OpenAI Math Release"],
+  "language": "eng",
+  "license": "Apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openai/math/blob/main/preprints/Zero-Plane-Rigidity-for-Einstein-Four-Manifolds-October-4-2026/einstein-boundary.pdf",
+      "relation": "reviews",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Source repository license: Apache-2.0 (checked 2026-12-09). This package does not copy the paper's text or the authors' code."
+}

@@ -1,0 +1,570 @@
+{
+  "summary": {
+    "checks": 93,
+    "passed": 93,
+    "failed": 0,
+    "seconds": 16.9,
+    "sympy": "1.14.0",
+    "python": "3.12.16"
+  },
+  "results": [
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "only (chi,|tau|)=(5,1) survives chi<7, |tau|/chi<4/15, parity",
+      "passed": true,
+      "detail": "survivors=[(5, -1), (5, 1)]"
+    },
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "2(1-3s/40)(1+s) increasing on [2,4], equals 7 at s=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "(2/3)(s0-2)/(1+s0) = 4/15 at s0=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "E v^2 = (13P+3)/7 when chi=5, tau=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "(13P+3)/7 <= 4 - 4E b + P  <=>  28 E b + 6P <= 25",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "integer case (Prop 4.8)",
+      "check": "mass 9/32 at 2: constraint expectations -5/2 and -1/8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "round S^4 (Ric=3g): Euler and signature identities (6)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "round S^4 (Ric=3g): volume deficit (7) holds",
+      "passed": true,
+      "detail": "V/(8pi^2/3)=1, bound=1"
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "CP^2 Fubini-Study (Ric=3g): Euler and signature identities (6)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "CP^2 Fubini-Study (Ric=3g): volume deficit (7) holds",
+      "passed": true,
+      "detail": "V/(8pi^2/3)=3/4, bound=37/40"
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "S^2(1/sqrt3) x S^2(1/sqrt3): Euler and signature identities (6)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "model spaces vs (6),(7)",
+      "check": "S^2(1/sqrt3) x S^2(1/sqrt3): volume deficit (7) holds",
+      "passed": true,
+      "detail": "V/(8pi^2/3)=2/3, bound=17/20"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "157/50 < pi < 22/7",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "sine minorant S(z) expanded coefficients match Lemma 4.6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "a0 - b0^3/24 - b0^7/322560 >= 9/5",
+      "passed": true,
+      "detail": "value=19063149197/10376641800"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "[float sample] 0 <= sin(pi z) - S(z) on [0,1/2], 1001 points",
+      "passed": true,
+      "detail": "min gap=0.000e+00"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "f <= beta^2(3-beta) on [0,5/8] reduces to u^6(6-13u^2+6u^4) >= 0",
+      "passed": true,
+      "detail": "difference factors as u**6*(2*u**2 - 3)*(3*u**2 - 2)"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "6-13u^2+6u^4 > 0 on [0,5/8] (roots at u^2=2/3,3/2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "f(5/8) = 7511875/8388608",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "comparison function at 5/8 equals 57500/59319 > 15/16",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "sine-squared weight has time variance t^2(1/12 - 1/(2 pi^2))",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "(3/2) pi^2 (1/12 - 1/(2pi^2)) <= 1/2  (so factor >= 1 - u^2/2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "eta_+ prefactor equals 9 pi/48",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "1 - det(I - beta B) = beta^2 |B|^2/2 + beta^3 det B (tr B = 0)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "row [0,1/2]: degree 31, integral > 11869/1000000",
+      "passed": true,
+      "detail": "integral ~ 0.01186985"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "row [1/2,5/8]: degree 31, integral > 1207/40000",
+      "passed": true,
+      "detail": "integral ~ 0.03017537"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "row [5/8,1]: degree 23, integral > 19759/500000",
+      "passed": true,
+      "detail": "integral ~ 0.03951889"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "rows sum > 163/2000 > 2/25 > 3/40",
+      "passed": true,
+      "detail": "sum ~ 0.08156411"
+    },
+    {
+      "group": "volume deficit (Sec 4)",
+      "check": "[float] eta_+ (true integral) exceeds certified sum",
+      "passed": true,
+      "detail": "eta_+ ~ 0.081882; 3/40 = 0.075"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "H''' = L z^(-5/2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "Phi''' = V",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "L(2x^2) printed form",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "V(2x^2) printed form",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "L(2x^2): degree 8 on [0,1], all coefficients > 1/100, least = 1/64",
+      "passed": true,
+      "detail": "least=1/64"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "D_*: degree 17 on four quarter-intervals, all > 2/5, least = 2459668689/5793382400",
+      "passed": true,
+      "detail": "least=2459668689/5793382400"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "32 d >= 88/5 from d >= 11/20; 4 sqrt2 < 17/3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "1+z^2/40-z^4/1152 >= 1+(31/1440)z^2 on [0,2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "25 + (31/45)z^2 - (346/25)z >= 17/225 on [0,2] (decreasing, value at 2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "t_+ - t_- numerator factors through (2-w)(10-37w)",
+      "passed": true,
+      "detail": "t+ - t- = (37*ww - 10)/(2*(ww - 2)*(ww + 2)*(3*ww + 20))"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "H(2) - H(w) = sqrt2 (R*(1) - x R*(x)), w = 2x^2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "P_-: degree 22 on [0,37/100], least coefficient matches printed value and > 1",
+      "passed": true,
+      "detail": "least ~ 1.169098"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "P_+: degree 22 on [0,37/100], least coefficient matches printed value and > 1",
+      "passed": true,
+      "detail": "least ~ 171.984458"
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "x = sqrt(w/2) <= 37/100 at w = 10/37",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "moment obstruction (Lemma 4.7)",
+      "check": "(1+z/2-z^2/8)^2 = 1+z-z^3/8+z^4/64",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "C_0: degree 2, interval minima 3971/3200, 1063/1600 > 1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "4C_0(...) - (2-v)(2A_0+L_0)^2: degree 5, interval minima 101027/20000, 283729/400000 > 1/2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "G: degree 4 on [0,1], all coefficients >= 9/10",
+      "passed": true,
+      "detail": "least ~ 0.914062"
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "H: degree 4 on [0,1], all coefficients >= 1/4",
+      "passed": true,
+      "detail": "least ~ 0.287578"
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "-Z_*: degree 8 on [0,1/16], all coefficients >= 13/100",
+      "passed": true,
+      "detail": "least ~ 0.134837"
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "64A^2u^2GH - Z_*^2: degree 16 on [1/16,1], all coefficients >= 3/25",
+      "passed": true,
+      "detail": "least ~ 0.124573"
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "(10/9)(h - 67/50 - (27/100)vb) = 2/5 - (3/10)vb",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "difference in (20) divided by v b P^4 equals A/v + A u^2/b + G v + H b - L",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "bracket 4r(r+3)-(r-1)(r+2)(r+1)^2: endpoints 16, 4; concave on [1,2]",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "gap identity = (2-r)/(8r) * bracket",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "scalar certificates (Lemma A.2)",
+      "check": "1+6v+v^2 - 4 sqrt(v)(1+v) = (sqrt(v)-1)^4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "E_B/v^2 = B H^{-1} B with sigma^2+rho^2=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "matrix (11) equals G_v assembled from B, C_N, E_B, energy metric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "-d/dsigma A_sigma equals the printed PSD expression in (21)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "Theta(1+t,1-t) = t^2 - t^4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "Q_v, Q_b, J = O(t^2) along v=1+t, b=1-t",
+      "passed": true,
+      "detail": "order<=1 parts=[0, 0, 0]"
+    },
+    {
+      "group": "Hessian and coupling algebra (Lemma 5.4, Sec 6)",
+      "check": "2|D_0|^2/6 = 30 v^2 (1 - 2 sigma v + v^2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "F_*(n,t) is even in t, degree 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "f_0(n) matches the printed polynomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "f_1(n) matches the printed polynomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "f_2(n) matches the printed polynomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "f_3(n) matches the printed polynomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "f_4(n) matches the printed polynomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "q_0 = h_0/d_0: exact division, degree 4, all coefficients >= 3",
+      "passed": true,
+      "detail": "least ~ 3.9242"
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "q_1 = h_1/d_1: exact division, degree 6, all coefficients >= 31",
+      "passed": true,
+      "detail": "least ~ 32.293"
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "q_2 = h_2/d_2: exact division, degree 7, all coefficients >= 1/5",
+      "passed": true,
+      "detail": "least ~ 0.20556"
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "q_3 = h_3/d_3: exact division, degree 7, all coefficients >= 12/5",
+      "passed": true,
+      "detail": "least ~ 2.4917"
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "q_4 = h_4/d_4: exact division, degree 7, all coefficients >= 9/5",
+      "passed": true,
+      "detail": "least ~ 1.8861"
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "F(0,0) = f_0(1) = 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "potential F (Lemma A.4)",
+      "check": "c >= 1/10 on the triangle (min at v=b=1)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "A on OSC: N=8, zeros=0, diag >= 16000, det >= 53000000",
+      "passed": true,
+      "detail": "min diag ~ 1.686e+04, min det ~ 5.342e+07"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "A on OCW0: N=8, zeros=0, diag >= 890, det >= 3900000",
+      "passed": true,
+      "detail": "min diag ~ 893.2, min det ~ 3.989e+06"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "A on SCU: N=8, zeros=0, diag >= 2400, det >= 3500000",
+      "passed": true,
+      "detail": "min diag ~ 2413, min det ~ 3.586e+06"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on OAS: N=9, zeros=0, diag >= 43, det >= 1050",
+      "passed": true,
+      "detail": "zeros at []; min diag ~ 43.57, min det ~ 1058"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on ASE: N=9, zeros=0, diag >= 43, det >= 490",
+      "passed": true,
+      "detail": "zeros at []; min diag ~ 43.57, min det ~ 497"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on ACE: N=10, zeros=1, diag >= 2, det >= 21",
+      "passed": true,
+      "detail": "zeros at [(0, 10)]; min diag ~ 2.061, min det ~ 21.67"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on SBE: N=9, zeros=0, diag >= 43, det >= 1300",
+      "passed": true,
+      "detail": "zeros at []; min diag ~ 43.57, min det ~ 1350"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on CBE: N=10, zeros=2, diag >= 13/100, det >= 4",
+      "passed": true,
+      "detail": "zeros at [(9, 1), (10, 0)]; min diag ~ 0.14, min det ~ 4.785"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "B on SUB: N=9, zeros=0, diag >= 5, det >= 290",
+      "passed": true,
+      "detail": "zeros at []; min diag ~ 5.185, min det ~ 293.3"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "CBE example triples at (8,0),(8,1),(8,2) match the printed values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "L_v on OCU: N=6, single zero at vertex C (0,6), others >= 9/10",
+      "passed": true,
+      "detail": "least nonzero ~ 0.9352"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "F + 12c delta^2 L_b on OSC: N=9, zero pattern as printed, others >= 19/100",
+      "passed": true,
+      "detail": "6 zeros; least nonzero ~ 0.1923"
+    },
+    {
+      "group": "matrix and boundary certificates (Lemma A.3)",
+      "check": "F + 12c delta^2 L_b on SCU: N=9, zero pattern as printed, others >= 9/1000",
+      "passed": true,
+      "detail": "7 zeros; least nonzero ~ 0.009788"
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "left and right quaternionic triples commute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "random planes never go below 1-(x+y)/2",
+      "passed": true,
+      "detail": "min(sampled - predicted) = 1.62e-03"
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "the lemma's simple 2-form (I_s+J_t)/2 is rank 2 and attains 1-(x+y)/2",
+      "passed": true,
+      "detail": "max error 4.4e-16"
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "v <= x <= 2v on random trace-free spectra",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "contraction gives Ric = 3 g for the block model",
+      "passed": true,
+      "detail": "Ric diag=[3. 3. 3. 3.]"
+    },
+    {
+      "group": "[float] curvature algebra (Lemma 2.1)",
+      "check": "|(S^2)_0|^2 = |S|^4/6 for trace-free 3x3",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+graph BT
+  n0["Theo. 1.1 Zero-plane rigidity"]
+  n1["Coro. 1.2"]
+  n2["Lemm. 2.1 Curvature blocks and nonnegative sectional curvature"]
+  n3["Lemm. 2.2 Representation rules"]
+  n4["Lemm. 2.3 Curvature-weighted operators"]
+  n5["Prop. 2.4 Differential equations for the Weyl blocks"]
+  n6["Lemm. 2.5 Parametrization of the Bianchi gradient space"]
+  n7["Prop. 2.6 Weak norm equation, including the zero set"]
+  n8["Prop. 3.1 Weighted variance"]
+  n9["Prop. 3.2 Normalized Sobolev inequality"]
+  n10["Prop. 3.3 Weyl-norm gap"]
+  n11["Prop. 3.4 Characteristic identities"]
+  n12["Prop. 4.1 Upper volume deficit"]
+  n13["Lemm. 4.2 Geodesic averages"]
+  n14["Lemm. 4.3 Upper polar bound"]
+  n15["Lemm. 4.4 The discrete Jacobi determinant"]
+  n16["Lemm. 4.5 Upper radial comparison"]
+  n17["Lemm. 4.6 A rational sine minorant"]
+  n18["Lemm. 4.7 Two constrained moments"]
+  n19["Prop. 4.8 Balanced Weyl moments"]
+  n20["Lemm. 5.1 The two Hessian components"]
+  n21["Lemm. 5.2 Nonnegativity on the highest Hessian type"]
+  n22["Prop. 5.3 Weighted Hessian inequality"]
+  n23["Lemm. 5.4 The quadratic-form matrices"]
+  n24["Lemm. 5.5 The cubic contraction"]
+  n25["Lemm. 5.6 Real-vector projection identities"]
+  n26["Prop. 5.7 The projection cost"]
+  n27["Prop. 6.1 Three bounds for the combined integrand"]
+  n28["Prop. 7.1 Constancy of the two Weyl norms"]
+  n29["Prop. 7.2 Parallel Weyl blocks"]
+  n30["Lemm. A.1 Bernstein conversion"]
+  n31["Lemm. A.2 Scalar certificates"]
+  n32["Lemm. A.3 Matrix and boundary certificates"]
+  n33["Lemm. A.4 The polynomial $F$"]
+  n0 --> n29
+  n1 --> n28
+  n1 --> n29
+  n1 --> n2
+  n1 --> n0
+  n4 --> n3
+  n5 --> n2
+  n5 --> n4
+  n7 --> n6
+  n10 --> n6
+  n10 --> n9
+  n10 --> n7
+  n12 --> n13
+  n12 --> n14
+  n12 --> n16
+  n12 --> n11
+  n12 --> n19
+  n16 --> n15
+  n16 --> n12
+  n19 --> n11
+  n19 --> n12
+  n19 --> n7
+  n19 --> n8
+  n19 --> n18
+  n22 --> n21
+  n22 --> n5
+  n22 --> n20
+  n23 --> n6
+  n23 --> n22
+  n24 --> n6
+  n26 --> n23
+  n26 --> n25
+  n27 --> n7
+  n27 --> n24
+  n27 --> n22
+  n27 --> n26
+  n27 --> n31
+  n27 --> n23
+  n27 --> n32
+  n27 --> n6
+  n27 --> n33
+  n28 --> n19
+  n28 --> n27
+  n28 --> n7
+  n28 --> n10
+  n29 --> n7
+  n31 --> n30
+  n31 --> n27
+  n32 --> n30
+  n32 --> n27
+  n33 --> n30
+  n33 --> n31
+  n33 --> n32
+  n33 --> n27

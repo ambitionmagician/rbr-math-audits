@@ -1,0 +1,94 @@
+[PASS] integer case (Prop 4.8): only (chi,|tau|)=(5,1) survives chi<7, |tau|/chi<4/15, parity  (survivors=[(5, -1), (5, 1)])
+[PASS] integer case (Prop 4.8): 2(1-3s/40)(1+s) increasing on [2,4], equals 7 at s=4
+[PASS] integer case (Prop 4.8): (2/3)(s0-2)/(1+s0) = 4/15 at s0=4
+[PASS] integer case (Prop 4.8): E v^2 = (13P+3)/7 when chi=5, tau=1
+[PASS] integer case (Prop 4.8): (13P+3)/7 <= 4 - 4E b + P  <=>  28 E b + 6P <= 25
+[PASS] integer case (Prop 4.8): mass 9/32 at 2: constraint expectations -5/2 and -1/8
+[PASS] model spaces vs (6),(7): round S^4 (Ric=3g): Euler and signature identities (6)
+[PASS] model spaces vs (6),(7): round S^4 (Ric=3g): volume deficit (7) holds  (V/(8pi^2/3)=1, bound=1)
+[PASS] model spaces vs (6),(7): CP^2 Fubini-Study (Ric=3g): Euler and signature identities (6)
+[PASS] model spaces vs (6),(7): CP^2 Fubini-Study (Ric=3g): volume deficit (7) holds  (V/(8pi^2/3)=3/4, bound=37/40)
+[PASS] model spaces vs (6),(7): S^2(1/sqrt3) x S^2(1/sqrt3): Euler and signature identities (6)
+[PASS] model spaces vs (6),(7): S^2(1/sqrt3) x S^2(1/sqrt3): volume deficit (7) holds  (V/(8pi^2/3)=2/3, bound=17/20)
+[PASS] volume deficit (Sec 4): 157/50 < pi < 22/7
+[PASS] volume deficit (Sec 4): sine minorant S(z) expanded coefficients match Lemma 4.6
+[PASS] volume deficit (Sec 4): a0 - b0^3/24 - b0^7/322560 >= 9/5  (value=19063149197/10376641800)
+[PASS] volume deficit (Sec 4): [float sample] 0 <= sin(pi z) - S(z) on [0,1/2], 1001 points  (min gap=0.000e+00)
+[PASS] volume deficit (Sec 4): f <= beta^2(3-beta) on [0,5/8] reduces to u^6(6-13u^2+6u^4) >= 0  (difference factors as u**6*(2*u**2 - 3)*(3*u**2 - 2))
+[PASS] volume deficit (Sec 4): 6-13u^2+6u^4 > 0 on [0,5/8] (roots at u^2=2/3,3/2)
+[PASS] volume deficit (Sec 4): f(5/8) = 7511875/8388608
+[PASS] volume deficit (Sec 4): comparison function at 5/8 equals 57500/59319 > 15/16
+[PASS] volume deficit (Sec 4): sine-squared weight has time variance t^2(1/12 - 1/(2 pi^2))
+[PASS] volume deficit (Sec 4): (3/2) pi^2 (1/12 - 1/(2pi^2)) <= 1/2  (so factor >= 1 - u^2/2)
+[PASS] volume deficit (Sec 4): eta_+ prefactor equals 9 pi/48
+[PASS] volume deficit (Sec 4): 1 - det(I - beta B) = beta^2 |B|^2/2 + beta^3 det B (tr B = 0)
+[PASS] volume deficit (Sec 4): row [0,1/2]: degree 31, integral > 11869/1000000  (integral ~ 0.01186985)
+[PASS] volume deficit (Sec 4): row [1/2,5/8]: degree 31, integral > 1207/40000  (integral ~ 0.03017537)
+[PASS] volume deficit (Sec 4): row [5/8,1]: degree 23, integral > 19759/500000  (integral ~ 0.03951889)
+[PASS] volume deficit (Sec 4): rows sum > 163/2000 > 2/25 > 3/40  (sum ~ 0.08156411)
+[PASS] volume deficit (Sec 4): [float] eta_+ (true integral) exceeds certified sum  (eta_+ ~ 0.081882; 3/40 = 0.075)
+[PASS] moment obstruction (Lemma 4.7): H''' = L z^(-5/2)
+[PASS] moment obstruction (Lemma 4.7): Phi''' = V
+[PASS] moment obstruction (Lemma 4.7): L(2x^2) printed form
+[PASS] moment obstruction (Lemma 4.7): V(2x^2) printed form
+[PASS] moment obstruction (Lemma 4.7): L(2x^2): degree 8 on [0,1], all coefficients > 1/100, least = 1/64  (least=1/64)
+[PASS] moment obstruction (Lemma 4.7): D_*: degree 17 on four quarter-intervals, all > 2/5, least = 2459668689/5793382400  (least=2459668689/5793382400)
+[PASS] moment obstruction (Lemma 4.7): 32 d >= 88/5 from d >= 11/20; 4 sqrt2 < 17/3
+[PASS] moment obstruction (Lemma 4.7): 1+z^2/40-z^4/1152 >= 1+(31/1440)z^2 on [0,2]
+[PASS] moment obstruction (Lemma 4.7): 25 + (31/45)z^2 - (346/25)z >= 17/225 on [0,2] (decreasing, value at 2)
+[PASS] moment obstruction (Lemma 4.7): t_+ - t_- numerator factors through (2-w)(10-37w)  (t+ - t- = (37*ww - 10)/(2*(ww - 2)*(ww + 2)*(3*ww + 20)))
+[PASS] moment obstruction (Lemma 4.7): H(2) - H(w) = sqrt2 (R*(1) - x R*(x)), w = 2x^2
+[PASS] moment obstruction (Lemma 4.7): P_-: degree 22 on [0,37/100], least coefficient matches printed value and > 1  (least ~ 1.169098)
+[PASS] moment obstruction (Lemma 4.7): P_+: degree 22 on [0,37/100], least coefficient matches printed value and > 1  (least ~ 171.984458)
+[PASS] moment obstruction (Lemma 4.7): x = sqrt(w/2) <= 37/100 at w = 10/37
+[PASS] moment obstruction (Lemma 4.7): (1+z/2-z^2/8)^2 = 1+z-z^3/8+z^4/64
+[PASS] scalar certificates (Lemma A.2): C_0: degree 2, interval minima 3971/3200, 1063/1600 > 1/2
+[PASS] scalar certificates (Lemma A.2): 4C_0(...) - (2-v)(2A_0+L_0)^2: degree 5, interval minima 101027/20000, 283729/400000 > 1/2
+[PASS] scalar certificates (Lemma A.2): G: degree 4 on [0,1], all coefficients >= 9/10  (least ~ 0.914062)
+[PASS] scalar certificates (Lemma A.2): H: degree 4 on [0,1], all coefficients >= 1/4  (least ~ 0.287578)
+[PASS] scalar certificates (Lemma A.2): -Z_*: degree 8 on [0,1/16], all coefficients >= 13/100  (least ~ 0.134837)
+[PASS] scalar certificates (Lemma A.2): 64A^2u^2GH - Z_*^2: degree 16 on [1/16,1], all coefficients >= 3/25  (least ~ 0.124573)
+[PASS] scalar certificates (Lemma A.2): (10/9)(h - 67/50 - (27/100)vb) = 2/5 - (3/10)vb
+[PASS] scalar certificates (Lemma A.2): difference in (20) divided by v b P^4 equals A/v + A u^2/b + G v + H b - L
+[PASS] scalar certificates (Lemma A.2): bracket 4r(r+3)-(r-1)(r+2)(r+1)^2: endpoints 16, 4; concave on [1,2]
+[PASS] scalar certificates (Lemma A.2): gap identity = (2-r)/(8r) * bracket
+[PASS] scalar certificates (Lemma A.2): 1+6v+v^2 - 4 sqrt(v)(1+v) = (sqrt(v)-1)^4
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): E_B/v^2 = B H^{-1} B with sigma^2+rho^2=1
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): matrix (11) equals G_v assembled from B, C_N, E_B, energy metric
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): -d/dsigma A_sigma equals the printed PSD expression in (21)
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): Theta(1+t,1-t) = t^2 - t^4
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): Q_v, Q_b, J = O(t^2) along v=1+t, b=1-t  (order<=1 parts=[0, 0, 0])
+[PASS] Hessian and coupling algebra (Lemma 5.4, Sec 6): 2|D_0|^2/6 = 30 v^2 (1 - 2 sigma v + v^2)
+[PASS] potential F (Lemma A.4): F_*(n,t) is even in t, degree 8
+[PASS] potential F (Lemma A.4): f_0(n) matches the printed polynomial
+[PASS] potential F (Lemma A.4): f_1(n) matches the printed polynomial
+[PASS] potential F (Lemma A.4): f_2(n) matches the printed polynomial
+[PASS] potential F (Lemma A.4): f_3(n) matches the printed polynomial
+[PASS] potential F (Lemma A.4): f_4(n) matches the printed polynomial
+[PASS] potential F (Lemma A.4): q_0 = h_0/d_0: exact division, degree 4, all coefficients >= 3  (least ~ 3.9242)
+[PASS] potential F (Lemma A.4): q_1 = h_1/d_1: exact division, degree 6, all coefficients >= 31  (least ~ 32.293)
+[PASS] potential F (Lemma A.4): q_2 = h_2/d_2: exact division, degree 7, all coefficients >= 1/5  (least ~ 0.20556)
+[PASS] potential F (Lemma A.4): q_3 = h_3/d_3: exact division, degree 7, all coefficients >= 12/5  (least ~ 2.4917)
+[PASS] potential F (Lemma A.4): q_4 = h_4/d_4: exact division, degree 7, all coefficients >= 9/5  (least ~ 1.8861)
+[PASS] potential F (Lemma A.4): F(0,0) = f_0(1) = 0
+[PASS] potential F (Lemma A.4): c >= 1/10 on the triangle (min at v=b=1)
+[PASS] matrix and boundary certificates (Lemma A.3): A on OSC: N=8, zeros=0, diag >= 16000, det >= 53000000  (min diag ~ 1.686e+04, min det ~ 5.342e+07)
+[PASS] matrix and boundary certificates (Lemma A.3): A on OCW0: N=8, zeros=0, diag >= 890, det >= 3900000  (min diag ~ 893.2, min det ~ 3.989e+06)
+[PASS] matrix and boundary certificates (Lemma A.3): A on SCU: N=8, zeros=0, diag >= 2400, det >= 3500000  (min diag ~ 2413, min det ~ 3.586e+06)
+[PASS] matrix and boundary certificates (Lemma A.3): B on OAS: N=9, zeros=0, diag >= 43, det >= 1050  (zeros at []; min diag ~ 43.57, min det ~ 1058)
+[PASS] matrix and boundary certificates (Lemma A.3): B on ASE: N=9, zeros=0, diag >= 43, det >= 490  (zeros at []; min diag ~ 43.57, min det ~ 497)
+[PASS] matrix and boundary certificates (Lemma A.3): B on ACE: N=10, zeros=1, diag >= 2, det >= 21  (zeros at [(0, 10)]; min diag ~ 2.061, min det ~ 21.67)
+[PASS] matrix and boundary certificates (Lemma A.3): B on SBE: N=9, zeros=0, diag >= 43, det >= 1300  (zeros at []; min diag ~ 43.57, min det ~ 1350)
+[PASS] matrix and boundary certificates (Lemma A.3): B on CBE: N=10, zeros=2, diag >= 13/100, det >= 4  (zeros at [(9, 1), (10, 0)]; min diag ~ 0.14, min det ~ 4.785)
+[PASS] matrix and boundary certificates (Lemma A.3): B on SUB: N=9, zeros=0, diag >= 5, det >= 290  (zeros at []; min diag ~ 5.185, min det ~ 293.3)
+[PASS] matrix and boundary certificates (Lemma A.3): CBE example triples at (8,0),(8,1),(8,2) match the printed values
+[PASS] matrix and boundary certificates (Lemma A.3): L_v on OCU: N=6, single zero at vertex C (0,6), others >= 9/10  (least nonzero ~ 0.9352)
+[PASS] matrix and boundary certificates (Lemma A.3): F + 12c delta^2 L_b on OSC: N=9, zero pattern as printed, others >= 19/100  (6 zeros; least nonzero ~ 0.1923)
+[PASS] matrix and boundary certificates (Lemma A.3): F + 12c delta^2 L_b on SCU: N=9, zero pattern as printed, others >= 9/1000  (7 zeros; least nonzero ~ 0.009788)
+[PASS] [float] curvature algebra (Lemma 2.1): left and right quaternionic triples commute
+[PASS] [float] curvature algebra (Lemma 2.1): random planes never go below 1-(x+y)/2  (min(sampled - predicted) = 1.62e-03)
+[PASS] [float] curvature algebra (Lemma 2.1): the lemma's simple 2-form (I_s+J_t)/2 is rank 2 and attains 1-(x+y)/2  (max error 4.4e-16)
+[PASS] [float] curvature algebra (Lemma 2.1): v <= x <= 2v on random trace-free spectra
+[PASS] [float] curvature algebra (Lemma 2.1): contraction gives Ric = 3 g for the block model  (Ric diag=[3. 3. 3. 3.])
+[PASS] [float] curvature algebra (Lemma 2.1): |(S^2)_0|^2 = |S|^4/6 for trace-free 3x3
+{"checks": 93, "passed": 93, "failed": 0, "seconds": 16.9, "sympy": "1.14.0", "python": "3.12.16"}
