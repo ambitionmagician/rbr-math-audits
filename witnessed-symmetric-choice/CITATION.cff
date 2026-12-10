@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this audit package, please cite it as below, and cite the source preprint."
+type: software
+title: "RBR Audit Package: Witnessed Symmetric Choice vs. Choiceless Polynomial Time with Counting"
+abstract: >-
+  Automated triage audit of the OpenAI Math Release preprint "Witnessed symmetric
+  choice is strictly stronger than choiceless polynomial time with counting"
+  (September 24, 2026). Includes an independent verifier that builds the paper's
+  charged grid structures and runs its witnessed-choice sentence on the smallest
+  grid pair (100 checks), and a shared LaTeX lemma-graph parser. All source papers
+  are unrefereed preprints. This audit is automated triage, not verification of
+  correctness.
+authors:
+  - given-names: Brent Allen
+    family-names: Jensen
+    affiliation: Radical Blueprinting Research
+    orcid: "https://orcid.org/0009-0007-1004-0742"
+    email: ambitionmagician@gmail.com
+    website: "https://radicalblueprintingresearch.org"
+version: "1.0.0"
+date-released: "2026-12-10"
+keywords:
+  - choiceless polynomial time
+  - witnessed symmetric choice
+  - finite model theory
+  - descriptive complexity
+  - Cai-Furer-Immerman
+  - counting logic
+  - proof audit
+  - automated triage
+  - OpenAI Math Release
+license: Apache-2.0
+references:
+  - type: generic
+    title: "Witnessed symmetric choice is strictly stronger than choiceless polynomial time with counting"
+    authors:
+      - name: OpenAI
+    year: 2026
+    notes: "OpenAI Math Release preprint, unrefereed. Citation key OAI:Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026"
+    url: "https://github.com/openai/math/blob/main/preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/paper.pdf"

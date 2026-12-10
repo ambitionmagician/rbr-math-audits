@@ -1,0 +1,1336 @@
+{
+  "nodes": [
+    {
+      "label": "thm:main",
+      "kind": "theorem",
+      "title": "",
+      "number": "1.1",
+      "section": "1",
+      "section_title": "Introduction",
+      "statement_refs": [],
+      "proof_refs": [
+        "sec:sentence",
+        "sen:all-input",
+        "grid:separation",
+        "eval:pair-equivalence"
+      ],
+      "cites": [
+        {
+          "key": "ls2023",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "bgs1999",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "bgs2002",
+          "locator": "Sections 4 and 6",
+          "where": "prose"
+        },
+        {
+          "key": "shelah2000",
+          "locator": "Introduction and Section 4",
+          "where": "prose"
+        },
+        {
+          "key": "bgs2002",
+          "locator": "Section 7",
+          "where": "prose"
+        },
+        {
+          "key": "pago2023",
+          "locator": "Introduction",
+          "where": "prose"
+        },
+        {
+          "key": "cfi1992",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "drr2008",
+          "locator": "Theorems 17 and 40, author version",
+          "where": "prose"
+        },
+        {
+          "key": "pakusaSchalthoeferSelman2016",
+          "locator": "Theorems 1 and 15",
+          "where": "prose"
+        },
+        {
+          "key": "abuZaid2014",
+          "locator": "Definition 15 and Corollary 19",
+          "where": "prose"
+        },
+        {
+          "key": "lichterSchweitzer2021",
+          "locator": "Theorem 1",
+          "where": "prose"
+        },
+        {
+          "key": "rossman2010",
+          "locator": "Theorem 6.1, author version",
+          "where": "prose"
+        },
+        {
+          "key": "pago2021",
+          "locator": "Theorem 2 and Corollary 3, full version",
+          "where": "prose"
+        },
+        {
+          "key": "pago2023",
+          "locator": "Theorems 1--2, full version",
+          "where": "prose"
+        },
+        {
+          "key": "gireHoang1998",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "dawarRicherby2003",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "ls2023",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "lichter2026",
+          "locator": "Theorems 1 and 3, version 8",
+          "where": "prose"
+        },
+        {
+          "key": "cptCompanion2026",
+          "locator": "Sections 2--5",
+          "where": "prose"
+        },
+        {
+          "key": "cptCompanion2026",
+          "locator": "Propositions 8, 11 and 13, Theorem 14",
+          "where": "prose"
+        },
+        {
+          "key": "bgs1999",
+          "locator": "Sections 8--9, published version",
+          "where": "prose"
+        },
+        {
+          "key": "drr2008",
+          "locator": "Section 8, Theorem 33, author version",
+          "where": "prose"
+        },
+        {
+          "key": "gireHoang1998",
+          "locator": "",
+          "where": "prose"
+        },
+        {
+          "key": "ls2023",
+          "locator": "Section 6",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [],
+      "prose_refs": [
+        "grid:transitivity",
+        "sec:structures",
+        "sec:grid-behavior",
+        "sec:support",
+        "sec:hf-transfer",
+        "sec:cpt-lower-bound"
+      ]
+    },
+    {
+      "label": "str:size",
+      "kind": "lemma",
+      "title": "",
+      "number": "3.1",
+      "section": "3",
+      "section_title": "Grid structures and their automorphisms",
+      "statement_refs": [],
+      "proof_refs": [
+        "str:configuration",
+        "str:size-formula",
+        "str:local-bounds"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "str:size-formula",
+        "str:charges",
+        "str:group-law"
+      ],
+      "prose_refs": [
+        "str:size",
+        "str:face-boundary"
+      ]
+    },
+    {
+      "label": "str:central-extension",
+      "kind": "lemma",
+      "title": "",
+      "number": "3.2",
+      "section": "3",
+      "section_title": "Grid structures and their automorphisms",
+      "statement_refs": [
+        "str:group-law"
+      ],
+      "proof_refs": [
+        "str:commutator"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "str:commutator",
+        "str:edge-action"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "str:action",
+      "kind": "proposition",
+      "title": "",
+      "number": "3.3",
+      "section": "3",
+      "section_title": "Grid structures and their automorphisms",
+      "statement_refs": [],
+      "proof_refs": [
+        "str:edge-action",
+        "str:face-boundary",
+        "str:edge-difference",
+        "str:edge-action",
+        "str:edge-action"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": [
+        "sec:support"
+      ]
+    },
+    {
+      "label": "sen:tree-test",
+      "kind": "lemma",
+      "title": "Exactness of the tree test",
+      "number": "4.1",
+      "section": "4",
+      "section_title": "A witnessed-choice sentence on all inputs",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [
+        "sen:sentence"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "sen:history",
+      "kind": "lemma",
+      "title": "",
+      "number": "4.2",
+      "section": "4",
+      "section_title": "A witnessed-choice sentence on all inputs",
+      "statement_refs": [],
+      "proof_refs": [
+        "sen:guarded-choice"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "sen:polynomial"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "sen:resources",
+      "kind": "lemma",
+      "title": "Resource bound",
+      "number": "4.3",
+      "section": "4",
+      "section_title": "A witnessed-choice sentence on all inputs",
+      "statement_refs": [
+        "sen:sentence",
+        "sen:polynomial"
+      ],
+      "proof_refs": [
+        "sen:history",
+        "sen:polynomial"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "sen:all-input",
+      "kind": "proposition",
+      "title": "A total all-input definition",
+      "number": "4.4",
+      "section": "4",
+      "section_title": "A witnessed-choice sentence on all inputs",
+      "statement_refs": [
+        "sen:sentence",
+        "sen:polynomial",
+        "sen:tree-test"
+      ],
+      "proof_refs": [
+        "sen:history",
+        "sen:resources",
+        "sen:output",
+        "sen:tree-test"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "grid:parameters",
+      "kind": "lemma",
+      "title": "",
+      "number": "5.1",
+      "section": "5",
+      "section_title": "Witnessed choices on the grids",
+      "statement_refs": [
+        "sec:sentence"
+      ],
+      "proof_refs": [
+        "str:size"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "grid:matching",
+      "kind": "lemma",
+      "title": "Recovering face coordinates",
+      "number": "5.2",
+      "section": "5",
+      "section_title": "Witnessed choices on the grids",
+      "statement_refs": [],
+      "proof_refs": [
+        "grid:match-equivalence",
+        "grid:base-equivalence"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "grid:match-equivalence",
+        "grid:base-equivalence",
+        "grid:candidates"
+      ],
+      "prose_refs": [
+        "grid:matching"
+      ]
+    },
+    {
+      "label": "grid:transitivity",
+      "kind": "proposition",
+      "title": "Transitivity for every parameter tree",
+      "number": "5.3",
+      "section": "5",
+      "section_title": "Witnessed choices on the grids",
+      "statement_refs": [],
+      "proof_refs": [
+        "grid:figure",
+        "str:action",
+        "str:edge-action",
+        "str:size",
+        "grid:candidates",
+        "grid:matching",
+        "str:action",
+        "grid:cycle-circulation",
+        "grid:post-local-scalar",
+        "grid:cycle-circulation",
+        "grid:candidates"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "grid:post-local-scalar",
+        "grid:cycle-circulation",
+        "grid:figure"
+      ],
+      "prose_refs": [
+        "grid:post-local-scalar",
+        "grid:transitivity"
+      ]
+    },
+    {
+      "label": "grid:tree-divergence",
+      "kind": "lemma",
+      "title": "Solving divergence on a tree",
+      "number": "5.4",
+      "section": "5",
+      "section_title": "Witnessed choices on the grids",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "grid:separation",
+      "kind": "theorem",
+      "title": "Opposite grid answers",
+      "number": "5.5",
+      "section": "5",
+      "section_title": "Witnessed choices on the grids",
+      "statement_refs": [
+        "sec:sentence"
+      ],
+      "proof_refs": [
+        "grid:parameters",
+        "grid:transitivity",
+        "grid:tree-divergence",
+        "sen:tree-test",
+        "sen:tree-test",
+        "sen:all-input"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "sup:definition",
+      "kind": "definition",
+      "title": "",
+      "number": "6.1",
+      "section": "6",
+      "section_title": "Small orbits give supports at every rank",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "sup:sparse-cochain",
+      "kind": "lemma",
+      "title": "Sparse cochains",
+      "number": "6.2",
+      "section": "6",
+      "section_title": "Small orbits give supports at every rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "sup:curl12",
+        "sup:curl13"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "sup:curl12",
+        "sup:curl13"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "sup:small-orbit",
+      "kind": "proposition",
+      "title": "Small-orbit support bound",
+      "number": "6.3",
+      "section": "6",
+      "section_title": "Small orbits give supports at every rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "str:commutator",
+        "sup:isotropic",
+        "sup:sparse-cochain",
+        "str:edge-action",
+        "sup:edge-support-size"
+      ],
+      "cites": [
+        {
+          "key": "cameron2000classical",
+          "locator": "Sections 3.1 and 3.3",
+          "where": "proof"
+        }
+      ],
+      "eq_labels": [
+        "sup:index",
+        "sup:isotropic",
+        "sup:edge-support-size"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "sup:hereditary",
+      "kind": "corollary",
+      "title": "",
+      "number": "6.4",
+      "section": "6",
+      "section_title": "Small orbits give supports at every rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "sup:small-orbit",
+        "str:size"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "sup:length"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "base:boundary",
+      "kind": "lemma",
+      "title": "Boundary estimate",
+      "number": "7.1",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [
+        "base:M"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "base:giant",
+      "kind": "lemma",
+      "title": "Persistent large component",
+      "number": "7.2",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [],
+      "proof_refs": [
+        "base:boundary"
+      ],
+      "cites": [
+        {
+          "key": "cfi1992",
+          "locator": "Section 6",
+          "where": "prose"
+        },
+        {
+          "key": "immermanLander1990",
+          "locator": "Counting Quantifiers",
+          "where": "prose"
+        }
+      ],
+      "eq_labels": [
+        "base:small-components"
+      ],
+      "prose_refs": [
+        "base:giant"
+      ]
+    },
+    {
+      "label": "base:equivalence",
+      "kind": "proposition",
+      "title": "Base counting equivalence",
+      "number": "7.3",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [
+        "base:M"
+      ],
+      "proof_refs": [
+        "base:defect",
+        "base:giant",
+        "base:giant",
+        "base:defect"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "base:defect"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "base:partial-flow",
+      "kind": "lemma",
+      "title": "Partial-flow extension",
+      "number": "7.4",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [
+        "base:balance"
+      ],
+      "proof_refs": [
+        "base:balance",
+        "base:boundary"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "base:balance"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "base:homogeneity",
+      "kind": "proposition",
+      "title": "Quantitative $K$-homogeneity",
+      "number": "7.5",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [],
+      "proof_refs": [
+        "base:partial-flow",
+        "base:class-predicate",
+        "base:homogeneity-bound",
+        "base:partial-flow",
+        "base:class-predicate"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "base:homogeneity-bound",
+        "base:class-predicate"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "base:width",
+      "kind": "corollary",
+      "title": "Widths at the support scale",
+      "number": "7.6",
+      "section": "7",
+      "section_title": "Counting equivalence and central-group homogeneity",
+      "statement_refs": [
+        "base:equivalence",
+        "base:homogeneity"
+      ],
+      "proof_refs": [
+        "base:homogeneity-bound",
+        "base:giant",
+        "base:equivalence"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "hf:transfer",
+      "kind": "theorem",
+      "title": "Transfer through small supports",
+      "number": "8.1",
+      "section": "8",
+      "section_title": "Counting equivalence at every finite rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "hf:atomic-transfer",
+        "hf:bijection"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "hf:extension-counts",
+      "kind": "lemma",
+      "title": "Extension counts",
+      "number": "8.2",
+      "section": "8",
+      "section_title": "Counting equivalence at every finite rank",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [
+        "hf:atomic-form",
+        "hf:set-form"
+      ],
+      "prose_refs": []
+    },
+    {
+      "label": "hf:representation",
+      "kind": "lemma",
+      "title": "Representation by forms",
+      "number": "8.3",
+      "section": "8",
+      "section_title": "Counting equivalence at every finite rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "hf:set-form"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "hf:atomic-transfer",
+      "kind": "lemma",
+      "title": "Transfer of atomic facts",
+      "number": "8.4",
+      "section": "8",
+      "section_title": "Counting equivalence at every finite rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "hf:extension-counts"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "hf:bijection",
+      "kind": "lemma",
+      "title": "Extension bijections",
+      "number": "8.5",
+      "section": "8",
+      "section_title": "Counting equivalence at every finite rank",
+      "statement_refs": [],
+      "proof_refs": [
+        "hf:extension-counts",
+        "hf:atomic-transfer",
+        "hf:extension-counts",
+        "hf:atomic-transfer",
+        "hf:extension-counts",
+        "hf:representation",
+        "hf:atomic-transfer"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "eval:trace",
+      "kind": "lemma",
+      "title": "Polynomial invariant evaluation family",
+      "number": "9.1",
+      "section": "9",
+      "section_title": "Full CPT cannot distinguish the grid pairs",
+      "statement_refs": [],
+      "proof_refs": [],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    },
+    {
+      "label": "eval:description",
+      "kind": "lemma",
+      "title": "Bounded-width description of a CPT evaluation",
+      "number": "9.2",
+      "section": "9",
+      "section_title": "Full CPT cannot distinguish the grid pairs",
+      "statement_refs": [],
+      "proof_refs": [
+        "eval:trace",
+        "eval:graph-invariant",
+        "eval:graph-invariant"
+      ],
+      "cites": [],
+      "eq_labels": [
+        "eval:graph-invariant"
+      ],
+      "prose_refs": [
+        "eval:description",
+        "sec:base-counting"
+      ]
+    },
+    {
+      "label": "eval:pair-equivalence",
+      "kind": "theorem",
+      "title": "Eventual equality for every CPT sentence",
+      "number": "9.3",
+      "section": "9",
+      "section_title": "Full CPT cannot distinguish the grid pairs",
+      "statement_refs": [],
+      "proof_refs": [
+        "eval:trace",
+        "eval:description",
+        "sup:hereditary",
+        "eval:description",
+        "base:width",
+        "hf:transfer",
+        "eval:description"
+      ],
+      "cites": [],
+      "eq_labels": [],
+      "prose_refs": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "thm:main",
+      "to": "sec:4",
+      "via": "sec:sentence",
+      "where": "proof"
+    },
+    {
+      "from": "thm:main",
+      "to": "sen:all-input",
+      "via": "sen:all-input",
+      "where": "proof"
+    },
+    {
+      "from": "thm:main",
+      "to": "grid:separation",
+      "via": "grid:separation",
+      "where": "proof"
+    },
+    {
+      "from": "thm:main",
+      "to": "eval:pair-equivalence",
+      "via": "eval:pair-equivalence",
+      "where": "proof"
+    },
+    {
+      "from": "thm:main",
+      "to": "grid:transitivity",
+      "via": "grid:transitivity",
+      "where": "prose"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:3",
+      "via": "sec:structures",
+      "where": "prose"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:5",
+      "via": "sec:grid-behavior",
+      "where": "prose"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:6",
+      "via": "sec:support",
+      "where": "prose"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:8",
+      "via": "sec:hf-transfer",
+      "where": "prose"
+    },
+    {
+      "from": "thm:main",
+      "to": "sec:9",
+      "via": "sec:cpt-lower-bound",
+      "where": "prose"
+    },
+    {
+      "from": "str:size",
+      "to": "sec:3",
+      "via": "str:configuration",
+      "where": "proof"
+    },
+    {
+      "from": "str:central-extension",
+      "to": "str:size",
+      "via": "str:group-law",
+      "where": "statement"
+    },
+    {
+      "from": "str:action",
+      "to": "str:central-extension",
+      "via": "str:edge-action",
+      "where": "proof"
+    },
+    {
+      "from": "str:action",
+      "to": "sec:3",
+      "via": "str:face-boundary",
+      "where": "proof"
+    },
+    {
+      "from": "str:action",
+      "to": "sec:6",
+      "via": "sec:support",
+      "where": "prose"
+    },
+    {
+      "from": "sen:history",
+      "to": "sec:4",
+      "via": "sen:guarded-choice",
+      "where": "proof"
+    },
+    {
+      "from": "sen:resources",
+      "to": "sen:tree-test",
+      "via": "sen:sentence",
+      "where": "statement"
+    },
+    {
+      "from": "sen:resources",
+      "to": "sen:history",
+      "via": "sen:polynomial",
+      "where": "statement"
+    },
+    {
+      "from": "sen:all-input",
+      "to": "sen:tree-test",
+      "via": "sen:sentence",
+      "where": "statement"
+    },
+    {
+      "from": "sen:all-input",
+      "to": "sen:history",
+      "via": "sen:polynomial",
+      "where": "statement"
+    },
+    {
+      "from": "sen:all-input",
+      "to": "sen:resources",
+      "via": "sen:resources",
+      "where": "proof"
+    },
+    {
+      "from": "sen:all-input",
+      "to": "sec:4",
+      "via": "sen:output",
+      "where": "proof"
+    },
+    {
+      "from": "grid:parameters",
+      "to": "sec:4",
+      "via": "sec:sentence",
+      "where": "statement"
+    },
+    {
+      "from": "grid:parameters",
+      "to": "str:size",
+      "via": "str:size",
+      "where": "proof"
+    },
+    {
+      "from": "grid:transitivity",
+      "to": "str:action",
+      "via": "str:action",
+      "where": "proof"
+    },
+    {
+      "from": "grid:transitivity",
+      "to": "str:central-extension",
+      "via": "str:edge-action",
+      "where": "proof"
+    },
+    {
+      "from": "grid:transitivity",
+      "to": "str:size",
+      "via": "str:size",
+      "where": "proof"
+    },
+    {
+      "from": "grid:transitivity",
+      "to": "grid:matching",
+      "via": "grid:candidates",
+      "where": "proof"
+    },
+    {
+      "from": "grid:separation",
+      "to": "sec:4",
+      "via": "sec:sentence",
+      "where": "statement"
+    },
+    {
+      "from": "grid:separation",
+      "to": "grid:parameters",
+      "via": "grid:parameters",
+      "where": "proof"
+    },
+    {
+      "from": "grid:separation",
+      "to": "grid:transitivity",
+      "via": "grid:transitivity",
+      "where": "proof"
+    },
+    {
+      "from": "grid:separation",
+      "to": "grid:tree-divergence",
+      "via": "grid:tree-divergence",
+      "where": "proof"
+    },
+    {
+      "from": "grid:separation",
+      "to": "sen:tree-test",
+      "via": "sen:tree-test",
+      "where": "proof"
+    },
+    {
+      "from": "grid:separation",
+      "to": "sen:all-input",
+      "via": "sen:all-input",
+      "where": "proof"
+    },
+    {
+      "from": "sup:small-orbit",
+      "to": "str:central-extension",
+      "via": "str:commutator",
+      "where": "proof"
+    },
+    {
+      "from": "sup:small-orbit",
+      "to": "sup:sparse-cochain",
+      "via": "sup:sparse-cochain",
+      "where": "proof"
+    },
+    {
+      "from": "sup:hereditary",
+      "to": "sup:small-orbit",
+      "via": "sup:small-orbit",
+      "where": "proof"
+    },
+    {
+      "from": "sup:hereditary",
+      "to": "str:size",
+      "via": "str:size",
+      "where": "proof"
+    },
+    {
+      "from": "base:giant",
+      "to": "base:boundary",
+      "via": "base:boundary",
+      "where": "proof"
+    },
+    {
+      "from": "base:equivalence",
+      "to": "base:boundary",
+      "via": "base:M",
+      "where": "statement"
+    },
+    {
+      "from": "base:equivalence",
+      "to": "base:giant",
+      "via": "base:giant",
+      "where": "proof"
+    },
+    {
+      "from": "base:partial-flow",
+      "to": "base:boundary",
+      "via": "base:boundary",
+      "where": "proof"
+    },
+    {
+      "from": "base:homogeneity",
+      "to": "base:partial-flow",
+      "via": "base:partial-flow",
+      "where": "proof"
+    },
+    {
+      "from": "base:width",
+      "to": "base:equivalence",
+      "via": "base:equivalence",
+      "where": "statement"
+    },
+    {
+      "from": "base:width",
+      "to": "base:homogeneity",
+      "via": "base:homogeneity",
+      "where": "statement"
+    },
+    {
+      "from": "base:width",
+      "to": "base:giant",
+      "via": "base:giant",
+      "where": "proof"
+    },
+    {
+      "from": "hf:transfer",
+      "to": "hf:atomic-transfer",
+      "via": "hf:atomic-transfer",
+      "where": "proof"
+    },
+    {
+      "from": "hf:transfer",
+      "to": "hf:bijection",
+      "via": "hf:bijection",
+      "where": "proof"
+    },
+    {
+      "from": "hf:representation",
+      "to": "hf:extension-counts",
+      "via": "hf:set-form",
+      "where": "proof"
+    },
+    {
+      "from": "hf:atomic-transfer",
+      "to": "hf:extension-counts",
+      "via": "hf:extension-counts",
+      "where": "proof"
+    },
+    {
+      "from": "hf:bijection",
+      "to": "hf:extension-counts",
+      "via": "hf:extension-counts",
+      "where": "proof"
+    },
+    {
+      "from": "hf:bijection",
+      "to": "hf:atomic-transfer",
+      "via": "hf:atomic-transfer",
+      "where": "proof"
+    },
+    {
+      "from": "hf:bijection",
+      "to": "hf:representation",
+      "via": "hf:representation",
+      "where": "proof"
+    },
+    {
+      "from": "eval:description",
+      "to": "eval:trace",
+      "via": "eval:trace",
+      "where": "proof"
+    },
+    {
+      "from": "eval:description",
+      "to": "sec:7",
+      "via": "sec:base-counting",
+      "where": "prose"
+    },
+    {
+      "from": "eval:pair-equivalence",
+      "to": "eval:trace",
+      "via": "eval:trace",
+      "where": "proof"
+    },
+    {
+      "from": "eval:pair-equivalence",
+      "to": "eval:description",
+      "via": "eval:description",
+      "where": "proof"
+    },
+    {
+      "from": "eval:pair-equivalence",
+      "to": "sup:hereditary",
+      "via": "sup:hereditary",
+      "where": "proof"
+    },
+    {
+      "from": "eval:pair-equivalence",
+      "to": "base:width",
+      "via": "base:width",
+      "where": "proof"
+    },
+    {
+      "from": "eval:pair-equivalence",
+      "to": "hf:transfer",
+      "via": "hf:transfer",
+      "where": "proof"
+    }
+  ],
+  "imports": {
+    "ls2023": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Section 6",
+        "where": "prose"
+      }
+    ],
+    "bgs1999": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Sections 8--9, published version",
+        "where": "prose"
+      }
+    ],
+    "bgs2002": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Sections 4 and 6",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Section 7",
+        "where": "prose"
+      }
+    ],
+    "shelah2000": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Introduction and Section 4",
+        "where": "prose"
+      }
+    ],
+    "pago2023": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Introduction",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorems 1--2, full version",
+        "where": "prose"
+      }
+    ],
+    "cfi1992": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "base:giant",
+        "number": "7.2",
+        "locator": "Section 6",
+        "where": "prose"
+      }
+    ],
+    "drr2008": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorems 17 and 40, author version",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Section 8, Theorem 33, author version",
+        "where": "prose"
+      }
+    ],
+    "pakusaSchalthoeferSelman2016": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorems 1 and 15",
+        "where": "prose"
+      }
+    ],
+    "abuZaid2014": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Definition 15 and Corollary 19",
+        "where": "prose"
+      }
+    ],
+    "lichterSchweitzer2021": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 1",
+        "where": "prose"
+      }
+    ],
+    "rossman2010": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 6.1, author version",
+        "where": "prose"
+      }
+    ],
+    "pago2021": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorem 2 and Corollary 3, full version",
+        "where": "prose"
+      }
+    ],
+    "gireHoang1998": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "dawarRicherby2003": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "",
+        "where": "prose"
+      }
+    ],
+    "lichter2026": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Theorems 1 and 3, version 8",
+        "where": "prose"
+      }
+    ],
+    "cptCompanion2026": [
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Sections 2--5",
+        "where": "prose"
+      },
+      {
+        "used_in": "thm:main",
+        "number": "1.1",
+        "locator": "Propositions 8, 11 and 13, Theorem 14",
+        "where": "prose"
+      }
+    ],
+    "cameron2000classical": [
+      {
+        "used_in": "sup:small-orbit",
+        "number": "6.3",
+        "locator": "Sections 3.1 and 3.3",
+        "where": "proof"
+      }
+    ],
+    "immermanLander1990": [
+      {
+        "used_in": "base:giant",
+        "number": "7.2",
+        "locator": "Counting Quantifiers",
+        "where": "prose"
+      }
+    ]
+  },
+  "citation_counts": {
+    "ls2023": 8,
+    "bgs1999": 3,
+    "bgs2002": 2,
+    "shelah2000": 1,
+    "pago2023": 2,
+    "cfi1992": 2,
+    "drr2008": 3,
+    "pakusaSchalthoeferSelman2016": 1,
+    "abuZaid2014": 1,
+    "lichterSchweitzer2021": 1,
+    "rossman2010": 1,
+    "pago2021": 1,
+    "gireHoang1998": 2,
+    "dawarRicherby2003": 1,
+    "lichter2026": 1,
+    "cptCompanion2026": 6,
+    "gurevichHadani2009": 1,
+    "cameron2000classical": 1,
+    "loomisWhitney1949": 1,
+    "immermanLander1990": 1
+  },
+  "section_labels": {
+    "sec:introduction": "1",
+    "sec:formalism": "2",
+    "str:structures": "3",
+    "sec:sentence": "4",
+    "sec:grid-behavior": "5",
+    "sec:support": "6",
+    "sec:base-counting": "7",
+    "hf:section": "8",
+    "eval:section": "9"
+  }
+}

@@ -1,0 +1,613 @@
+{
+ "summary": {
+  "checks": 100,
+  "passed": 100,
+  "failed": 0,
+  "seconds": 33.2,
+  "seed": 20261210,
+  "python": "3.12.16",
+  "numpy": "2.5.5"
+ },
+ "results": [
+  {
+   "group": "geometry",
+   "check": "L=2: face boundaries satisfy partial c^f = 0 (3.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=2: |F(e)|<=4, |F(v)|<=12, 3<=d(v)<=6 (3.2)",
+   "passed": true,
+   "detail": "max|F(e)|=2, max|F(v)|=3, deg range=[3,3]"
+  },
+  {
+   "group": "geometry",
+   "check": "L=2: closed form for N_L matches direct sum (3.7)",
+   "passed": true,
+   "detail": "N_L = 55404"
+  },
+  {
+   "group": "geometry",
+   "check": "L=2: L^3 <= N_L <= (3^10+3^29) L^3 and |E| = 3L^2(L-1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=2: dim K = |E|-|V|+1 (connected box)",
+   "passed": true,
+   "detail": "dim K = 5"
+  },
+  {
+   "group": "geometry",
+   "check": "L=3: face boundaries satisfy partial c^f = 0 (3.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=3: |F(e)|<=4, |F(v)|<=12, 3<=d(v)<=6 (3.2)",
+   "passed": true,
+   "detail": "max|F(e)|=4, max|F(v)|=12, deg range=[3,6]"
+  },
+  {
+   "group": "geometry",
+   "check": "L=3: closed form for N_L matches direct sum (3.7)",
+   "passed": true,
+   "detail": "N_L = 6.865132e+13"
+  },
+  {
+   "group": "geometry",
+   "check": "L=3: L^3 <= N_L <= (3^10+3^29) L^3 and |E| = 3L^2(L-1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=3: dim K = |E|-|V|+1 (connected box)",
+   "passed": true,
+   "detail": "dim K = 28"
+  },
+  {
+   "group": "geometry",
+   "check": "L=4: face boundaries satisfy partial c^f = 0 (3.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=4: |F(e)|<=4, |F(v)|<=12, 3<=d(v)<=6 (3.2)",
+   "passed": true,
+   "detail": "max|F(e)|=4, max|F(v)|=12, deg range=[3,6]"
+  },
+  {
+   "group": "geometry",
+   "check": "L=4: closed form for N_L matches direct sum (3.7)",
+   "passed": true,
+   "detail": "N_L = 5.491267e+14"
+  },
+  {
+   "group": "geometry",
+   "check": "L=4: L^3 <= N_L <= (3^10+3^29) L^3 and |E| = 3L^2(L-1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=4: dim K = |E|-|V|+1 (connected box)",
+   "passed": true,
+   "detail": "dim K = 81"
+  },
+  {
+   "group": "geometry",
+   "check": "L=5: face boundaries satisfy partial c^f = 0 (3.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=5: |F(e)|<=4, |F(v)|<=12, 3<=d(v)<=6 (3.2)",
+   "passed": true,
+   "detail": "max|F(e)|=4, max|F(v)|=12, deg range=[3,6]"
+  },
+  {
+   "group": "geometry",
+   "check": "L=5: closed form for N_L matches direct sum (3.7)",
+   "passed": true,
+   "detail": "N_L = 1.853209e+15"
+  },
+  {
+   "group": "geometry",
+   "check": "L=5: L^3 <= N_L <= (3^10+3^29) L^3 and |E| = 3L^2(L-1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "L=5: dim K = |E|-|V|+1 (connected box)",
+   "passed": true,
+   "detail": "dim K = 176"
+  },
+  {
+   "group": "geometry",
+   "check": "Lemma 3.1: scalar choices at a degree-3 vertex with b_v=0 number 3^(d-1)",
+   "passed": true,
+   "detail": "9"
+  },
+  {
+   "group": "geometry",
+   "check": "Lemma 3.1: scalar choices at a degree-3 vertex with b_v=1 number 3^(d-1)",
+   "passed": true,
+   "detail": "9"
+  },
+  {
+   "group": "geometry",
+   "check": "Lemma 3.1: scalar choices at a degree-3 vertex with b_v=2 number 3^(d-1)",
+   "passed": true,
+   "detail": "9"
+  },
+  {
+   "group": "geometry",
+   "check": "N_L / L^3 at L=10 lies in [1, 3^10+3^29]",
+   "passed": true,
+   "detail": "N_L/L^3 = 3.5140e+13"
+  },
+  {
+   "group": "geometry",
+   "check": "N_L / L^3 at L=100 lies in [1, 3^10+3^29]",
+   "passed": true,
+   "detail": "N_L/L^3 = 6.4595e+13"
+  },
+  {
+   "group": "geometry",
+   "check": "N_L / L^3 at L=1000 lies in [1, 3^10+3^29]",
+   "passed": true,
+   "detail": "N_L/L^3 = 6.8219e+13"
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2: multiplication (3.9) associative on 30 random triples",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2: commutator formula (3.10) on 30 random pairs",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2: products stay in C_F x K (B(a,a') is a circulation)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=3: multiplication (3.9) associative on 30 random triples",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=3: commutator formula (3.10) on 30 random pairs",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=3: products stay in C_F x K (B(a,a') is a circulation)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: |A_b| equals N_2 from (3.7)",
+   "passed": true,
+   "detail": "|A_b| = 55404"
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: random h_(a,k) #1 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: random h_(a,k) #2 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: random h_(a,k) #3 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: control: removing the correction term in (3.11) breaks some Z_delta (test is sensitive)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: h_x o h_y = h_(xy) on all edge atoms",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b0: action is faithful (nontrivial elements move a zero state)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: |A_b| equals N_2 from (3.7)",
+   "passed": true,
+   "detail": "|A_b| = 55404"
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: random h_(a,k) #1 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: random h_(a,k) #2 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: random h_(a,k) #3 is an automorphism (block bijections, images are configurations, Z_delta on every 7th row of pairs; Prop 3.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: control: removing the correction term in (3.11) breaks some Z_delta (test is sensitive)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: h_x o h_y = h_(xy) on all edge atoms",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "heisenberg",
+   "check": "L=2 b1: action is faithful (nontrivial elements move a zero state)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: Check(A) holds and Inc recovers the box (Lemma 5.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: P nonempty and contains (X_o, X_q1, X_q2, X_q3) (Lemma 5.1)",
+   "passed": true,
+   "detail": "|P| = 2688 of 4096"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: simple 4-cycles described = 8 per elementary face",
+   "passed": true,
+   "detail": "48 descriptions"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: match_f(s,s') <=> equal f-vectors on sampled pairs (Lemma 5.2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: baseEq_h(s,s') <=> u = u' (Lemma 5.2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: parent tree spans, candidate sets equal (5.3) and are nonempty",
+   "passed": true,
+   "detail": "6 parameter tuples"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: origin labels 1,2 give the traversal signs; cycle relation = graph of h_(0,k) (Prop 5.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: g = h_(0,k) o h_(a,0) maps s to s', fixes x pointwise, local part moves <= B atoms (Prop 5.3)",
+   "passed": true,
+   "detail": "max atoms moved by a local map = 41067, B = 1098086038153056"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b0: tree-elimination output = True on every tested parameter and path (Lemma 4.1, Thm 5.5)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: Check(A) holds and Inc recovers the box (Lemma 5.1)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: P nonempty and contains (X_o, X_q1, X_q2, X_q3) (Lemma 5.1)",
+   "passed": true,
+   "detail": "|P| = 2688 of 4096"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: simple 4-cycles described = 8 per elementary face",
+   "passed": true,
+   "detail": "48 descriptions"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: match_f(s,s') <=> equal f-vectors on sampled pairs (Lemma 5.2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: baseEq_h(s,s') <=> u = u' (Lemma 5.2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: parent tree spans, candidate sets equal (5.3) and are nonempty",
+   "passed": true,
+   "detail": "6 parameter tuples"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: origin labels 1,2 give the traversal signs; cycle relation = graph of h_(0,k) (Prop 5.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: g = h_(0,k) o h_(a,0) maps s to s', fixes x pointwise, local part moves <= B atoms (Prop 5.3)",
+   "passed": true,
+   "detail": "max atoms moved by a local map = 41067, B = 1098086038153056"
+  },
+  {
+   "group": "sentence",
+   "check": "L=2 b1: tree-elimination output = False on every tested parameter and path (Lemma 4.1, Thm 5.5)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=3: any non-tree scalar selection extends for b0 and never for b1 (Thm 5.5, scalar part)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=4: any non-tree scalar selection extends for b0 and never for b1 (Thm 5.5, scalar part)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=5: any non-tree scalar selection extends for b0 and never for b1 (Thm 5.5, scalar part)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=6: any non-tree scalar selection extends for b0 and never for b1 (Thm 5.5, scalar part)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "Lemma 5.4: zero-sum divergence on a tree has exactly one solution (n = 1..29)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=3: extension exists <=> every component balanced (Lemma 7.4), 80 random (T, sigma)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=3: a violating component of size <= min(L^3/2, (|T|/c)^1.5) exists when unbalanced (Lemma 7.4)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=4: extension exists <=> every component balanced (Lemma 7.4), 80 random (T, sigma)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "linear",
+   "check": "L=4: a violating component of size <= min(L^3/2, (|T|/c)^1.5) exists when unbalanced (Lemma 7.4)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=2: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=2: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.500"
+  },
+  {
+   "group": "support",
+   "check": "L=3: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=3: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.429"
+  },
+  {
+   "group": "support",
+   "check": "L=4: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=4: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.386"
+  },
+  {
+   "group": "support",
+   "check": "L=5: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=5: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.629"
+  },
+  {
+   "group": "support",
+   "check": "L=6: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=6: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.500"
+  },
+  {
+   "group": "support",
+   "check": "L=7: Lemma 6.2 construction keeps the curl and differs by a gradient",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=7: Lemma 6.2 support bound |supp r| <= L t (stated: <= 2 L t)",
+   "passed": true,
+   "detail": "max |supp r|/(L t) = 0.347"
+  },
+  {
+   "group": "support",
+   "check": "L=2: rank of beta_ell equals 2 x (number of nonzero curls) (Prop 6.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=2: gradients have zero curl (C partial^T = 0)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=2: ker(curl) = im(partial^T) (rank C + rank partial = |E|)",
+   "passed": true,
+   "detail": "5 + 7 = 12"
+  },
+  {
+   "group": "support",
+   "check": "L=3: rank of beta_ell equals 2 x (number of nonzero curls) (Prop 6.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=3: gradients have zero curl (C partial^T = 0)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "support",
+   "check": "L=3: ker(curl) = im(partial^T) (rank C + rank partial = |E|)",
+   "passed": true,
+   "detail": "28 + 26 = 54"
+  },
+  {
+   "group": "boundary",
+   "check": "L=2: |boundary R| >= c |R|^(2/3) for every R with |R| <= 4 (exhaustive)",
+   "passed": true,
+   "detail": "min ratio 1.5874 vs c = 0.2063"
+  },
+  {
+   "group": "boundary",
+   "check": "L=3: boundary estimate on 4026 sampled and box-shaped sets (Lemma 7.1)",
+   "passed": true,
+   "detail": "min ratio 2.0801 vs c = 0.2063"
+  },
+  {
+   "group": "boundary",
+   "check": "L=4: boundary estimate on 4062 sampled and box-shaped sets (Lemma 7.1)",
+   "passed": true,
+   "detail": "min ratio 1.5874 vs c = 0.2063"
+  },
+  {
+   "group": "constants",
+   "check": "B = 16(3^9 + 3^29)",
+   "passed": true,
+   "detail": "B = 1098086038153056 ~ 1.098e+15"
+  },
+  {
+   "group": "constants",
+   "check": "max |Y_e| = 3^9 and max |X_v| = 3^29 (interior edge, interior vertex)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "group": "constants",
+   "check": "Lemma 7.2: first L where the counting bound in its proof rules out all-small components",
+   "passed": true,
+   "detail": "L >= 11,448,076 (about 1.14e+07); check monotone beyond"
+  },
+  {
+   "group": "constants",
+   "check": "Corollary 7.6 sufficient L for q=1, m=10 (first L where all stated inequalities hold)",
+   "passed": true,
+   "detail": "L >= 2.651e+51"
+  },
+  {
+   "group": "constants",
+   "check": "Corollary 7.6 sufficient L for q=2, m=50 (first L where all stated inequalities hold)",
+   "passed": true,
+   "detail": "L >= 1.676e+59"
+  },
+  {
+   "group": "constants",
+   "check": "Corollary 7.6 sufficient L for q=4, m=200 (first L where all stated inequalities hold)",
+   "passed": true,
+   "detail": "L >= 7.716e+66"
+  }
+ ]
+}

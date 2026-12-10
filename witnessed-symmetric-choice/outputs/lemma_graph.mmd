@@ -1,0 +1,78 @@
+graph BT
+  n0["Theo. 1.1"]
+  n1["Lemm. 3.1"]
+  n2["Lemm. 3.2"]
+  n3["Prop. 3.3"]
+  n4["Lemm. 4.1 Exactness of the tree test"]
+  n5["Lemm. 4.2"]
+  n6["Lemm. 4.3 Resource bound"]
+  n7["Prop. 4.4 A total all-input definition"]
+  n8["Lemm. 5.1"]
+  n9["Lemm. 5.2 Recovering face coordinates"]
+  n10["Prop. 5.3 Transitivity for every parameter tree"]
+  n11["Lemm. 5.4 Solving divergence on a tree"]
+  n12["Theo. 5.5 Opposite grid answers"]
+  n13["Defi. 6.1"]
+  n14["Lemm. 6.2 Sparse cochains"]
+  n15["Prop. 6.3 Small-orbit support bound"]
+  n16["Coro. 6.4"]
+  n17["Lemm. 7.1 Boundary estimate"]
+  n18["Lemm. 7.2 Persistent large component"]
+  n19["Prop. 7.3 Base counting equivalence"]
+  n20["Lemm. 7.4 Partial-flow extension"]
+  n21["Prop. 7.5 Quantitative $K$-homogeneity"]
+  n22["Coro. 7.6 Widths at the support scale"]
+  n23["Theo. 8.1 Transfer through small supports"]
+  n24["Lemm. 8.2 Extension counts"]
+  n25["Lemm. 8.3 Representation by forms"]
+  n26["Lemm. 8.4 Transfer of atomic facts"]
+  n27["Lemm. 8.5 Extension bijections"]
+  n28["Lemm. 9.1 Polynomial invariant evaluation family"]
+  n29["Lemm. 9.2 Bounded-width description of a CPT evaluation"]
+  n30["Theo. 9.3 Eventual equality for every CPT sentence"]
+  n0 --> n7
+  n0 --> n12
+  n0 --> n30
+  n0 --> n10
+  n2 --> n1
+  n3 --> n2
+  n6 --> n4
+  n6 --> n5
+  n7 --> n4
+  n7 --> n5
+  n7 --> n6
+  n8 --> n1
+  n10 --> n3
+  n10 --> n2
+  n10 --> n1
+  n10 --> n9
+  n12 --> n8
+  n12 --> n10
+  n12 --> n11
+  n12 --> n4
+  n12 --> n7
+  n15 --> n2
+  n15 --> n14
+  n16 --> n15
+  n16 --> n1
+  n18 --> n17
+  n19 --> n17
+  n19 --> n18
+  n20 --> n17
+  n21 --> n20
+  n22 --> n19
+  n22 --> n21
+  n22 --> n18
+  n23 --> n26
+  n23 --> n27
+  n25 --> n24
+  n26 --> n24
+  n27 --> n24
+  n27 --> n26
+  n27 --> n25
+  n29 --> n28
+  n30 --> n28
+  n30 --> n29
+  n30 --> n16
+  n30 --> n22
+  n30 --> n23
